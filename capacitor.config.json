@@ -1,0 +1,6 @@
+{
+  "appId": "com.afrijob.connect",
+  "appName": "Afrijob Connect",
+  "webDir": "out",
+  "bundledWebRuntime": false
+}

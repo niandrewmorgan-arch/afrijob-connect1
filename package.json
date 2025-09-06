@@ -1,0 +1,12 @@
+{
+  "name": "afrijob-connect-ready",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:web": "next build && next export -o out",
+    "cap:android:init": "npx cap add android || true",
+    "cap:android:copy": "npx cap copy android",
+    "cap:android:open": "npx cap open android"
+  },
+  "dependencies": {}
+}
